@@ -62,6 +62,33 @@ export const content = {
     heading: 'News',
     items: [
       {
+        id: 'dilution-refrigerators-at-10-mk',
+        date: '2026-12',
+        dateLabel: 'December 2026',
+        title: 'Two Dilution Refrigerators Reach 10 mK',
+        body: 'Both dilution refrigerators are now installed at the Hybrid Quantum Lab at Peking University and reached temperatures below 10 mK during testing. One of the refrigerators is shared with Matteo Fadel. The new cryogenic systems will support experiments on superconducting qubits and their interactions with individual quanta of sound, known as phonons. Thanks to everyone who helped with the installation and cooldown!',
+        photos: [
+          {
+            file: 'refrigerator-installation.jpg',
+            alt: 'A dilution refrigerator mounted in its support frame at the lab',
+            caption: 'One of the newly installed dilution refrigerators.',
+            position: '50% 60%',
+          },
+          {
+            file: 'refrigerator-team.jpg',
+            alt: 'The team standing beside a dilution refrigerator in the lab',
+            caption: 'The team beside a newly installed refrigerator.',
+            position: '50% 75%',
+          },
+          {
+            file: 'refrigerator-cooldown.jpg',
+            alt: 'A cryogenic temperature controller displaying a reading of 7.24 millikelvin',
+            caption: 'A temperature reading below 10 mK during testing.',
+            position: '50% 50%',
+          },
+        ],
+      },
+      {
         id: 'building-the-lab',
         date: '2026-11',
         dateLabel: 'November 2026',

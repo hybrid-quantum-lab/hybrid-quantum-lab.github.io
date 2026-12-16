@@ -258,7 +258,7 @@ export default function App() {
         <div className="max-w-6xl mx-auto px-6">
           <SectionTitle>{content.news.heading}</SectionTitle>
           {content.news.items.map(item => (
-            <article key={item.id} aria-labelledby={`news-${item.id}`}>
+            <article key={item.id} aria-labelledby={`news-${item.id}`} className="mb-16 last:mb-0">
               <time dateTime={item.date} style={{ color: C.crimson, fontFamily: sans, fontSize: '0.875rem', fontWeight: 600 }}>
                 {item.dateLabel}
               </time>
